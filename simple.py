@@ -25,3 +25,6 @@ while True:
     else:
         print(f"You got it in {attempts} tries!")
         break
+
+        name=input("Enter your name: ")
+        print(name)
