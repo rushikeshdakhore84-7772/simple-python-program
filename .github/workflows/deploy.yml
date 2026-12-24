@@ -1,4 +1,7 @@
-
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 name: Simple CI CD Pipeline
 
 on:
